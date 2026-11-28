@@ -1,137 +1,123 @@
 {
   "weather": {
-    "cur_temp": 0.57,
-    "cur_icon": "01d",
+    "cur_temp": 0.49,
+    "cur_icon": "01n",
     "cur_descr": "ясно",
     "cur_humidity": 80,
-    "cur_pressure": 1029,
-    "last_upd": "28.11.2026 10:59:11",
+    "cur_pressure": 1027,
+    "last_upd": "28.11.2026 19:08:44",
     "day_name_1": "Вс.",
-    "temp_1": "+4",
+    "temp_1": "+3",
     "icon_1": "04d",
     "descr_1": "пасмурно",
-    "humidity_1": 79,
+    "humidity_1": 82,
     "pressure_1": 1025,
     "day_name_2": "Пн.",
-    "temp_2": "+2",
+    "temp_2": "+1",
     "icon_2": "04d",
     "descr_2": "пасмурно",
-    "humidity_2": 99,
+    "humidity_2": 97,
     "pressure_2": 1032,
     "day_name_3": "Вт.",
-    "temp_3": "+4",
+    "temp_3": "+3",
     "icon_3": "04d",
     "descr_3": "пасмурно",
-    "humidity_3": 90,
+    "humidity_3": 95,
     "pressure_3": 1029
   },
   "namaz": {
     "Фаджр": "06:10",
     "Восход": "08:04",
     "Зухр": "12:23",
-    "Аср": "14:25",
+    "Аср": "14:24",
     "Магриб": "16:42",
     "Иша": "18:30",
-    "last_upd": "28.11.2026 10:59:11"
+    "last_upd": "28.11.2026 19:08:45"
   },
   "currency_rates": {
     "USD": {
-      "buy": 457.0,
-      "sale": 460.0
+      "buy": 456.5,
+      "sale": 460.5
     },
     "EUR": {
-      "buy": 499.97,
-      "sale": 504.97
+      "buy": 499.47,
+      "sale": 505.47
     },
-    "last_upd": "28.11.2026 10:59:16"
+    "last_upd": "28.11.2026 19:08:49"
   },
   "temp_history": [
-    {
-      "temp": -2.02,
-      "icon": "01n",
-      "descr": "ясно",
-      "timestamp": "24.11.2026 01:38:53",
-      "index": 1
-    },
     {
       "temp": 3.98,
       "icon": "01d",
       "descr": "ясно",
       "timestamp": "24.11.2026 13:12:09",
-      "index": 2
+      "index": 1
     },
     {
       "temp": 0.35,
       "icon": "01n",
       "descr": "ясно",
       "timestamp": "24.11.2026 23:56:45",
-      "index": 3
+      "index": 2
     },
     {
       "temp": 1.66,
       "icon": "01d",
       "descr": "ясно",
       "timestamp": "25.11.2026 11:59:57",
-      "index": 4
+      "index": 3
     },
     {
       "temp": 1.39,
       "icon": "04n",
       "descr": "пасмурно",
       "timestamp": "25.11.2026 23:14:43",
-      "index": 5
+      "index": 4
     },
     {
       "temp": 1.06,
       "icon": "04d",
       "descr": "пасмурно",
       "timestamp": "26.11.2026 11:38:06",
-      "index": 6
+      "index": 5
     },
     {
       "temp": 0.55,
       "icon": "04n",
       "descr": "пасмурно",
       "timestamp": "26.11.2026 23:10:46",
-      "index": 7
+      "index": 6
     },
     {
       "temp": 1.31,
       "icon": "04d",
       "descr": "пасмурно",
       "timestamp": "27.11.2026 11:40:10",
-      "index": 8
+      "index": 7
     },
     {
       "temp": -3.48,
       "icon": "01n",
       "descr": "ясно",
       "timestamp": "27.11.2026 22:51:10",
-      "index": 9
+      "index": 8
     },
     {
       "temp": 0.57,
       "icon": "01d",
       "descr": "ясно",
       "timestamp": "28.11.2026 10:59:11",
+      "index": 9
+    },
+    {
+      "temp": 0.49,
+      "icon": "01n",
+      "descr": "ясно",
+      "timestamp": "28.11.2026 19:08:44",
       "index": 10
     }
   ],
   "currency_history": [
-    {
-      "timestamp": "24.11.2026 01:38:58",
-      "rates": {
-        "USD": {
-          "buy": 453.0,
-          "sale": 457.0
-        },
-        "EUR": {
-          "buy": 496.09,
-          "sale": 502.09
-        }
-      },
-      "index": 1
-    },
     {
       "timestamp": "24.11.2026 13:12:13",
       "rates": {
@@ -144,7 +130,7 @@
           "sale": 506.8
         }
       },
-      "index": 2
+      "index": 1
     },
     {
       "timestamp": "24.11.2026 23:56:48",
@@ -158,7 +144,7 @@
           "sale": 506.2
         }
       },
-      "index": 3
+      "index": 2
     },
     {
       "timestamp": "25.11.2026 12:00:01",
@@ -172,7 +158,7 @@
           "sale": 503.6
         }
       },
-      "index": 4
+      "index": 3
     },
     {
       "timestamp": "25.11.2026 23:14:47",
@@ -186,7 +172,7 @@
           "sale": 503.01
         }
       },
-      "index": 5
+      "index": 4
     },
     {
       "timestamp": "26.11.2026 11:38:12",
@@ -200,7 +186,7 @@
           "sale": 505.43
         }
       },
-      "index": 6
+      "index": 5
     },
     {
       "timestamp": "26.11.2026 23:10:49",
@@ -214,7 +200,7 @@
           "sale": 505.93
         }
       },
-      "index": 7
+      "index": 6
     },
     {
       "timestamp": "27.11.2026 11:40:14",
@@ -228,7 +214,7 @@
           "sale": 504.97
         }
       },
-      "index": 8
+      "index": 7
     },
     {
       "timestamp": "27.11.2026 22:51:14",
@@ -242,7 +228,7 @@
           "sale": 505.47
         }
       },
-      "index": 9
+      "index": 8
     },
     {
       "timestamp": "28.11.2026 10:59:16",
@@ -254,6 +240,20 @@
         "EUR": {
           "buy": 499.97,
           "sale": 504.97
+        }
+      },
+      "index": 9
+    },
+    {
+      "timestamp": "28.11.2026 19:08:49",
+      "rates": {
+        "USD": {
+          "buy": 456.5,
+          "sale": 460.5
+        },
+        "EUR": {
+          "buy": 499.47,
+          "sale": 505.47
         }
       },
       "index": 10
